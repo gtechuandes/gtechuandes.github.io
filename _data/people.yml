@@ -347,8 +347,7 @@
   group: phd
   areas: [scott]
   name: "Paz Torres Praderio"
-  photo: ""
-  initials: "PT"         # sin esto saldría "PP" (primera y última palabra del nombre)
+  photo: "paz-torres.jpg"
   role:
     es: "Estudiante de doctorado"
     en: "PhD Student"
@@ -356,18 +355,18 @@
     es: "Doctorado en Ciencias de la Ingeniería"
     en: "PhD in Engineering Sciences"
   focus:
-    es: "Crecimiento autotrófico de <em>Cupriavidus necator</em> en sistemas de alta transferencia gas-líquido con recirculación gaseosa."
-    en: "Autotrophic growth of <em>Cupriavidus necator</em> in high gas–liquid transfer systems with gas recirculation."
+    es: "Redox rewiring and model-guided engineering of <em>Rhodococcus opacus</em> DSM43205 for enhanced autotrophic lipid biosynthesis."
+    en: "Redox rewiring and model-guided engineering of <em>Rhodococcus opacus</em> DSM43205 for enhanced autotrophic lipid biosynthesis."
   links:
-    email: ""
+    email: "cptorres@miuandes.cl"
     orcid: ""
-    linkedin: ""
+    linkedin: "paz-torres-praderio-09285b1ab"
 
 - id: violeta-gomez
   group: phd
-  areas: [scott]
-  name: "Violeta Gómez"
-  photo: ""
+  areas: [vergara, scott]   # guía: Alberto Vergara · co-guía: Felipe Scott
+  name: "Violeta Gómez Borraz"
+  photo: "violeta-gomez.jpg"
   role:
     es: "Estudiante de doctorado"
     en: "PhD Student"
@@ -375,12 +374,51 @@
     es: "Doctorado en Ciencias de la Ingeniería"
     en: "PhD in Engineering Sciences"
   focus:
-    es: "Modelamiento de un sistema de regeneración de cofactores no canónicos para la producción de metabolitos acoplada al crecimiento celular."
-    en: "Modelling a non-canonical cofactor regeneration system for growth-coupled metabolite production."
+    es: "Evaluación de la viabilidad termodinámica y de los rendimientos de carbono y electrones en la bioconversión de CO₂/H₂ en <em>Cupriavidus necator</em> mediante un circuito redox ortogonal de NMN(H)."
+    en: "Thermodynamic feasibility and carbon and electron yields of CO₂/H₂ bioconversion in <em>Cupriavidus necator</em> through an orthogonal NMN(H) redox circuit."
   links:
-    email: ""
+    email: "vegomez1@miuandes.cl"
     orcid: ""
-    linkedin: ""
+    linkedin: "violeta-gomez-borraz-006b46311"
+
+- id: francisco-espana
+  group: phd
+  areas: [scott]
+  name: "Francisco España Chávez"
+  photo: "francisco-espana.jpg"
+  role:
+    es: "Estudiante de doctorado"
+    en: "PhD Student"
+  affiliation:
+    es: "Facultad de Ingeniería y Ciencias Aplicadas, Universidad de los Andes"
+    en: "Faculty of Engineering and Applied Sciences, Universidad de los Andes"
+  degree:
+    es: "Doctorado en Ciencias de la Ingeniería (en curso), Universidad de los Andes · Magíster en Economía Agraria y Ambiental, Pontificia Universidad Católica de Chile · Ingeniero Químico, Universidad de Santiago de Chile"
+    en: "PhD in Engineering Sciences (in progress), Universidad de los Andes · Master's in Agricultural and Environmental Economics, Pontificia Universidad Católica de Chile · Chemical Engineer, Universidad de Santiago de Chile"
+  bio:
+    es: >-
+      En su doctorado desarrolla modelos de optimización para diseñar parques
+      eco-industriales: cómo integrar corrientes y tecnologías de tratamiento entre
+      plantas para reducir emisiones y residuos, comparando alternativas por su costo de
+      inversión y operación y por su desempeño ambiental. Combina modelación de procesos,
+      análisis de escenarios y economía ambiental, y en 2025–2026 hizo una pasantía de
+      investigación en la University of Waterloo, Canadá. Aporta al grupo la evaluación
+      técnico-económica y ambiental de proyectos, respaldada por nueve años de
+      experiencia en consultoría ambiental e industrial.
+    en: >-
+      In his doctorate he develops optimization models to design eco-industrial parks:
+      how to integrate streams and treatment technologies across plants to cut emissions
+      and waste, comparing alternatives by their capital and operating costs and their
+      environmental performance. He combines process modelling, scenario analysis and
+      environmental economics, and in 2025–2026 he was a visiting research student at the
+      University of Waterloo, Canada. He brings the group the techno-economic and
+      environmental assessment of projects, backed by nine years of experience in
+      environmental and industrial consulting.
+  links:
+    email: "fjespana@miuandes.cl"
+    orcid: "0000-0002-6856-9215"
+    linkedin: "fj-espana"
+    scholar: "https://scholar.google.com/citations?user=4o0tRRsAAAAJ"
 
 - id: cristobal-nunez
   group: undergrad
