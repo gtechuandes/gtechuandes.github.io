@@ -3,7 +3,8 @@
 # en 0). Al agregar una noticia, usa un índice distinto al de la anterior del
 # mismo tipo, para que dos seguidas no repitan la fórmula.
 #
-# kind: defensa | titulacion | premio | congreso | proyecto | publicacion
+# kind: defensa | titulacion | premio | congreso | proyecto | publicacion | prensa
+#       (prensa = apariciones en medios; no tiene plantillas, siempre lleva `texto`)
 # Marcadores por tipo: ver informacion/LEEME.md
 # Todos los marcadores (`nombre`, `titulo`, `profesores`, `premio`, `congreso`,
 # `contribucion`, `lugar`, `proyecto`, `revista`) aceptan un texto único o uno por idioma
@@ -17,6 +18,37 @@
 # `texto` ({es:, en:}) reemplaza la plantilla cuando una noticia necesita su
 # propia frase; admite los mismos marcadores. Úsalo solo como excepción.
 # La hora de `date` no se muestra: solo ordena las noticias del mismo día.
+
+# --- Prensa ----------------------------------------------------------------------
+- date: 2026-12-22 18:00:00
+  kind: prensa
+  areas: [aguas]
+  nombre: { es: "El profesor César Huiliñir", en: "Professor César Huiliñir" }
+  texto:
+    es: "{nombre}, director del Doctorado en Ciencias de la Ingeniería, fue consultado por BioBioChile sobre la contaminación por manganeso del río Mapocho, vinculada a la operación Los Bronces de Anglo American."
+    en: "{nombre}, director of the PhD in Engineering Sciences, spoke to BioBioChile about the manganese contamination of the Mapocho River, linked to Anglo American's Los Bronces operation."
+  extra:
+    es: "Explicó que remover el manganeso es técnicamente posible, pero que las plantas de agua potable convencionales, diseñadas para retirar sólidos y desinfectar, no cuentan con los procesos de oxidación que exigen concentraciones tan altas."
+    en: "He explained that removing manganese is technically possible, but that conventional drinking-water plants, designed to remove solids and disinfect, lack the oxidation processes such high concentrations require."
+  link: "https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/ciencia/2026/12/22/por-que-las-plantas-de-agua-potable-no-estan-preparadas-para-eliminar-el-exceso-de-manganeso.shtml"
+  link_label:
+    es: "Leer la nota en BioBioChile"
+    en: "Read the story on BioBioChile (in Spanish)"
+  photo: "prensa-cesar-manganeso.jpg"   # su foto de perfil; la nota no trae foto suya
+
+# --- AGU Annual Meeting 2026 (San Francisco, 7–11 dic 2026) -------------------
+- date: 2026-12-11 12:00:00
+  kind: congreso
+  template: 0
+  areas: [aguas, moreno]
+  nombre: { es: "Felipe Carreño, investigador postdoctoral,", en: "Felipe Carreño, postdoctoral researcher," }
+  contribucion: "Calibrating the Individual Denitrification Sub-Processes with Established Biofilter Geometry and Hydrodynamics Accurately Captures the Treatment Performance"
+  congreso: { es: "AGU Annual Meeting 2026", en: "the AGU Annual Meeting 2026" }
+  lugar: { es: "el Moscone Center de San Francisco, Estados Unidos", en: "San Francisco, USA" }
+  extra:
+    es: "El póster, parte de su Fondecyt de Postdoctorado N.º 3250412, presenta un modelo CFD 3D a escala de poro de un biofiltro de azufre para remover nitrato de aguas subterráneas. Coautores: César Huiliñir, Patricio Moreno, Santiago Vila, Andrés Orellana, Samuel Abogabir y Verónica Morales (UC Davis), con cuyo grupo colaboró además en un segundo póster."
+    en: "The poster, part of his Fondecyt Postdoctoral grant No. 3250412, presents a pore-resolved 3D CFD model of a sulfur packed-bed biofilter for nitrate removal from groundwater. Co-authors: César Huiliñir, Patricio Moreno, Santiago Vila, Andrés Orellana, Samuel Abogabir and Verónica Morales (UC Davis), whose group he also worked with on a second poster."
+  photo: "congreso-agu26-felipe.jpg"
 
 # --- Publicaciones -------------------------------------------------------------
 - date: 2026-11-18 10:11:00
