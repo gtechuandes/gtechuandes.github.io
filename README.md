@@ -3,8 +3,8 @@
 Sitio paraguas del grupo, con **Jekyll** y **GitHub Pages**. Bilingüe español /
 inglés, sin base de datos: todo el contenido vive en archivos YAML de `_data/`.
 
-- **En línea:** https://gtechuandestest.github.io
-- **Repositorio:** `gtechuandestest/gtechuandestest.github.io` (owner `faclopez91`)
+- **En línea:** https://gtechuandes.github.io
+- **Repositorio:** `gtechuandes/gtechuandes.github.io` (owner `faclopez91`)
 - **Material fuente:** `../informacion/` — fuera del repositorio, no se publica.
 
 ---
