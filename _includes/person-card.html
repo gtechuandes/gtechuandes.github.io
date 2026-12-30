@@ -12,8 +12,8 @@
     <h3>{{ p.name }}</h3>
     {% if p.role[page.lang] != "" %}<p class="pcard__role">{{ p.role[page.lang] }}</p>{% endif %}
     {% if p.affiliation[page.lang] != "" %}<p class="pcard__aff">{{ p.affiliation[page.lang] }}</p>{% endif %}
-    {% if p.degree[page.lang] != "" %}<p class="pcard__degree">{{ p.degree[page.lang] }}</p>{% endif %}
-    {% if p.bio[page.lang] != "" %}<p class="pcard__bio">{{ p.bio[page.lang] }}</p>{% endif %}
+    {% if p.degree[page.lang] and p.degree[page.lang] != "" %}<p class="pcard__degree">{{ p.degree[page.lang] }}</p>{% elsif p.program[page.lang] and p.program[page.lang] != "" %}<p class="pcard__degree">{{ p.program[page.lang] }}</p>{% endif %}
+    {% if p.bio[page.lang] and p.bio[page.lang] != "" %}<p class="pcard__bio">{{ p.bio[page.lang] }}</p>{% elsif p.focus[page.lang] and p.focus[page.lang] != "" %}<p class="pcard__bio">{{ p.focus[page.lang] }}</p>{% endif %}
     {% if p.interests[page.lang] and p.interests[page.lang].size > 0 %}
       <ul class="tags">{% for i in p.interests[page.lang] %}<li>{{ i }}</li>{% endfor %}</ul>
     {% endif %}

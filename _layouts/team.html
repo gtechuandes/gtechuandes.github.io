@@ -6,13 +6,15 @@ layout: default
   <header class="phead"><h1>{{ t.pages.team }}</h1><p class="phead__intro">{{ t.pages.team_intro }}</p></header>
 
   {% assign grupos = "lead,postdoc,staff,phd,msc,undergrad" | split: "," %}
+  {% comment %} Grupos que siempre van en ficha ancha, tengan o no `bio`. {% endcomment %}
+  {% assign anchos = "phd" | split: "," %}
   {% for g in grupos %}
     {% assign delgrupo = site.data.people | where: "group", g %}
     {% if delgrupo.size > 0 %}
       <h2 class="sub">{{ t.team[g] }}</h2>
-      {% for p in delgrupo %}{% if p.bio and p.bio[page.lang] != '' %}{% include person-card.html person=p %}{% endif %}{% endfor %}
+      {% for p in delgrupo %}{% if anchos contains g or p.bio and p.bio[page.lang] != '' %}{% include person-card.html person=p %}{% endif %}{% endfor %}
       <div class="pgrid">
-        {% for p in delgrupo %}{% unless p.bio and p.bio[page.lang] != '' %}{% include person-mini.html person=p %}{% endunless %}{% endfor %}
+        {% for p in delgrupo %}{% unless anchos contains g or p.bio and p.bio[page.lang] != '' %}{% include person-mini.html person=p %}{% endunless %}{% endfor %}
       </div>
     {% endif %}
   {% endfor %}

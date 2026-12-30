@@ -73,14 +73,15 @@ layout: default
   <section class="wrap band">
     <h2>{{ t.pages.team }}</h2>
     {% assign grupos = "lead,postdoc,staff,phd,msc,undergrad" | split: "," %}
+    {% assign anchos = "phd" | split: "," %}
     {% for g in grupos %}
       {% assign delgrupo = gente | where: "group", g %}
       {% if delgrupo.size > 0 %}
         <h3 class="sub">{{ t.team[g] }}</h3>
         {% comment %} Con bio → ficha ancha. Sin bio → tarjeta compacta. {% endcomment %}
-        {% for p in delgrupo %}{% if p.bio and p.bio[page.lang] != '' %}{% include person-card.html person=p %}{% endif %}{% endfor %}
+        {% for p in delgrupo %}{% if anchos contains g or p.bio and p.bio[page.lang] != '' %}{% include person-card.html person=p %}{% endif %}{% endfor %}
         <div class="pgrid">
-          {% for p in delgrupo %}{% unless p.bio and p.bio[page.lang] != '' %}{% include person-mini.html person=p %}{% endunless %}{% endfor %}
+          {% for p in delgrupo %}{% unless anchos contains g or p.bio and p.bio[page.lang] != '' %}{% include person-mini.html person=p %}{% endunless %}{% endfor %}
         </div>
       {% endif %}
     {% endfor %}

@@ -351,6 +351,9 @@
   role:
     es: "Estudiante de doctorado"
     en: "PhD Student"
+  affiliation:
+    es: "Facultad de Ingeniería y Ciencias Aplicadas, Universidad de los Andes"
+    en: "Faculty of Engineering and Applied Sciences, Universidad de los Andes"
   program:
     es: "Doctorado en Ciencias de la Ingeniería"
     en: "PhD in Engineering Sciences"
@@ -370,6 +373,9 @@
   role:
     es: "Estudiante de doctorado"
     en: "PhD Student"
+  affiliation:
+    es: "Facultad de Ingeniería y Ciencias Aplicadas, Universidad de los Andes"
+    en: "Faculty of Engineering and Applied Sciences, Universidad de los Andes"
   program:
     es: "Doctorado en Ciencias de la Ingeniería"
     en: "PhD in Engineering Sciences"
@@ -428,6 +434,9 @@
   role:
     es: "Estudiante de doctorado"
     en: "PhD Student"
+  affiliation:
+    es: "Facultad de Ingeniería y Ciencias Aplicadas, Universidad de los Andes"
+    en: "Faculty of Engineering and Applied Sciences, Universidad de los Andes"
   program:
     es: "Doctorado en Ciencias de la Ingeniería"
     en: "PhD in Engineering Sciences"
