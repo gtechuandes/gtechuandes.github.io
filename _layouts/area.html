@@ -72,7 +72,7 @@ layout: default
   {% if gente.size > 0 %}
   <section class="wrap band">
     <h2>{{ t.pages.team }}</h2>
-    {% assign grupos = "lead,postdoc,staff,phd,undergrad" | split: "," %}
+    {% assign grupos = "lead,postdoc,staff,phd,msc,undergrad" | split: "," %}
     {% for g in grupos %}
       {% assign delgrupo = gente | where: "group", g %}
       {% if delgrupo.size > 0 %}

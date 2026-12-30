@@ -5,7 +5,7 @@ layout: default
 <div class="wrap">
   <header class="phead"><h1>{{ t.pages.team }}</h1><p class="phead__intro">{{ t.pages.team_intro }}</p></header>
 
-  {% assign grupos = "lead,postdoc,staff,phd,undergrad" | split: "," %}
+  {% assign grupos = "lead,postdoc,staff,phd,msc,undergrad" | split: "," %}
   {% for g in grupos %}
     {% assign delgrupo = site.data.people | where: "group", g %}
     {% if delgrupo.size > 0 %}

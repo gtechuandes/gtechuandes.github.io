@@ -1,6 +1,6 @@
 # ---------------------------------------------------------------------------
 # Equipo activo.
-#   group:  lead | postdoc | staff | phd | undergrad   → decide la SECCIÓN
+#   group:  lead | postdoc | staff | phd | msc | undergrad   → decide la SECCIÓN
 #   bio:    presente o ausente                          → decide el FORMATO
 #           con bio  → ficha ancha    (person-card.html)
 #           sin bio  → tarjeta compacta (person-mini.html)
@@ -419,6 +419,46 @@
     orcid: "0000-0002-6856-9215"
     linkedin: "fj-espana"
     scholar: "https://scholar.google.com/citations?user=4o0tRRsAAAAJ"
+
+- id: javier-saleh
+  group: phd
+  areas: [vergara, scott]   # guía: Alberto Vergara · co-guía: Felipe Scott
+  name: "Javier Saleh Cumsille"
+  photo: "javier-saleh.jpg"
+  role:
+    es: "Estudiante de doctorado"
+    en: "PhD Student"
+  program:
+    es: "Doctorado en Ciencias de la Ingeniería"
+    en: "PhD in Engineering Sciences"
+  focus:
+    es: "Optimizing mass transfer of CO₂/H₂/O₂ mixtures through an intensified co-current downflow contactor bioreactor."
+    en: "Optimizing mass transfer of CO₂/H₂/O₂ mixtures through an intensified co-current downflow contactor bioreactor."
+  links:
+    email: "jisaleh@miuandes.cl"
+    orcid: ""
+    linkedin: "javier-saleh-cumsille-306638211"
+
+# --- Estudiantes de magíster ---------------------------------------------------
+
+- id: valentina-vila
+  group: msc
+  areas: [vergara]
+  name: "Valentina Vila Cisternas"
+  photo: "valentina-vila.jpg"
+  role:
+    es: "Estudiante de magíster"
+    en: "Master's Student"
+  program:
+    es: "Magíster en Ciencias de la Ingeniería"
+    en: "MSc in Engineering Sciences"
+  focus:
+    es: "Estudio de la transferencia de oxígeno en un reactor de flujo descendente en paralelo por contacto."
+    en: "Oxygen transfer in a co-current downflow contactor reactor."
+  links:
+    email: "vavila@miuandes.cl"
+    orcid: ""
+    linkedin: "valentina-vila-003877306"
 
 - id: cristobal-nunez
   group: undergrad

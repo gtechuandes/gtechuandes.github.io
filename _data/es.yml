@@ -58,6 +58,7 @@ team:
   postdoc: "Investigadores postdoctorales"
   staff: "Equipo técnico y de gestión"
   phd: "Estudiantes de doctorado"
+  msc: "Estudiantes de magíster"
   undergrad: "Memoristas y tesistas"
   alumni: "Ex integrantes"
   alumni_name: "Nombre"
